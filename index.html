@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open This Weekend has moved</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://openthisweekend.com/">
+<!-- Belt and braces: the script below redirects instantly and carries any
+     ?agent= / #mls= along with it. This meta refresh is the fallback for
+     anyone with JavaScript disabled — it drops the query string, which is
+     why the script runs first. -->
+<meta http-equiv="refresh" content="2; url=https://openthisweekend.com/">
+<script>
+  // Preserve the path, query (?agent=Liz), and hash (#mls=...) so agent
+  // attribution and shared routes survive the hop to the new domain.
+  (function () {
+    var dest = 'https://openthisweekend.com'
+             + window.location.pathname
+             + window.location.search
+             + window.location.hash;
+    window.location.replace(dest); // replace() so Back doesn't bounce them here
+  })();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center;
+         justify-content: center; background: #32143f; color: #fff;
+         font-family: 'Century Gothic', 'Trebuchet MS', Arial, Helvetica, sans-serif;
+         text-align: center; padding: 24px; box-sizing: border-box; }
+  .card { max-width: 420px; }
+  .brand { display: block; font-size: 11px; font-weight: bold; letter-spacing: 3px;
+           text-transform: uppercase; color: #E098FF; margin-bottom: 18px; }
+  h1 { font-size: 22px; margin: 0 0 12px; }
+  p { color: rgba(255,255,255,0.7); font-size: 15px; line-height: 1.5; margin: 0 0 24px; }
+  a.cta { display: inline-block; background: #E8A820; color: #32143f; text-decoration: none;
+          font-weight: bold; padding: 14px 28px; border-radius: 8px; letter-spacing: 0.3px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <span class="brand">ABODEslc &middot; Keller Williams Utah</span>
+    <h1>We&rsquo;ve moved to openthisweekend.com</h1>
+    <p>Taking you there now&hellip;</p>
+    <a class="cta" href="https://openthisweekend.com/">Open This Weekend &rarr;</a>
+  </div>
+</body>
+</html>
